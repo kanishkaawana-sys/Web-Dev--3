@@ -3,8 +3,8 @@
 
 | | |
 |---|---|
-| **Submitted by** | Apurvam (sole developer) |
-| **Roll No.** | 2501730032 |
+| **Submitted by** | Kanishka Awana (sole developer) |
+| **Roll No.** | 2501730204 |
 | **Course / Programme** | B.Tech Cse AI/ML |
 | **Institution** | K. R. Mangalam University |
 | **Technology** | Node.js, Express.js, MongoDB (Mongoose), JWT, Socket.IO |
